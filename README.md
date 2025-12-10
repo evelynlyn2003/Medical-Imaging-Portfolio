@@ -3,6 +3,7 @@
 
 ## 參考專案 / 相關資源
 - []()
+  遷移學習
 
 - [Pneumonia‑ViT‑Classification](https://github.com/evelynlyn2003/Pneumonia-ViT-Classification)
 
